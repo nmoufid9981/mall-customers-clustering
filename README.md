@@ -1,6 +1,6 @@
-# 🛍️ Mall Customers Segmentation using Clustering
+# Mall Customers Segmentation using Clustering
 
-## 📌 Project Description
+## Project Description
 
 This project focuses on customer segmentation using unsupervised machine learning techniques.  
 The goal is to group mall customers into different clusters based on their purchasing behavior and annual income.
@@ -9,7 +9,7 @@ Customer segmentation helps businesses better understand customer profiles and i
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 The dataset used is **Mall Customers Dataset** and contains the following features:
 
@@ -17,11 +17,11 @@ The dataset used is **Mall Customers Dataset** and contains the following featur
 - Genre
 - Age
 - Annual Income (k$)
-- Spending Score (1-100)
+- Spending Score (1–100)
 
 ---
 
-## 🔍 Exploratory Data Analysis (EDA)
+## Exploratory Data Analysis (EDA)
 
 Several visualizations were performed to better understand the dataset:
 
@@ -37,7 +37,7 @@ These visualizations helped identify natural customer groupings.
 
 ---
 
-## ⚙️ Data Preprocessing
+## Data Preprocessing
 
 The following preprocessing steps were applied:
 
@@ -47,13 +47,13 @@ The following preprocessing steps were applied:
 Selected features for clustering:
 
 - Annual Income (k$)
-- Spending Score (1-100)
+- Spending Score (1–100)
 
 ---
 
-## 🤖 Clustering Algorithms
+## Clustering Algorithms
 
-### 🌳 Agglomerative Hierarchical Clustering
+### Agglomerative Hierarchical Clustering
 
 - Dendrogram visualization
 - Hierarchical cluster formation
@@ -61,7 +61,7 @@ Selected features for clustering:
 
 ---
 
-### 🔵 KMeans Clustering
+### KMeans Clustering
 
 - Elbow Method used to determine optimal number of clusters
 - KMeans++ initialization
@@ -69,7 +69,7 @@ Selected features for clustering:
 
 ---
 
-### 🔴 DBSCAN
+### DBSCAN
 
 - Density-based clustering
 - Outlier detection
@@ -78,48 +78,45 @@ Selected features for clustering:
 
 ---
 
-## 📊 Model Comparison
+## Model Comparison
 
-| Algorithm | Advantages | Limitations |
-|------------|------------|-------------|
-| KMeans | Fast and simple | Requires choosing k |
-| Agglomerative | Good hierarchy visualization | Computationally expensive |
-| DBSCAN | Detects noise and outliers | Sensitive to parameters |
+| Algorithm      | Advantages                         | Limitations                        |
+|----------------|----------------------------------|------------------------------------|
+| KMeans         | Fast and simple                   | Requires choosing k                |
+| Agglomerative  | Good hierarchy visualization      | Computationally expensive          |
+| DBSCAN         | Detects noise and outliers        | Sensitive to parameters            |
 
 ---
 
-## 📈 Results
+## Results
 
 The clustering algorithms successfully identified different customer profiles such as:
 
-- 💎 High income & high spending customers
-- 💰 High income & low spending customers
-- 🛒 Average customers
-- 📉 Low income customers
+- High income & high spending customers  
+- High income & low spending customers  
+- Average customers  
+- Low income customers  
 
 ---
 
-## 📊 Results / Visualizations
+## Visualizations
 
-### 🌳 Agglomerative Clustering
-
-![Agglomerative Clusters](images/agglo.png)
-
----
-
-### 🔵 KMeans Clusters
-
-![KMeans Clusters](images/kmeans.png)
+### Agglomerative Clustering
+![Agglomerative Clusters](images/agglo_clusters.png)
 
 ---
 
-### 🔴 DBSCAN Clusters
-
-![DBSCAN Clusters](images/dbscan.png)
+### KMeans Clusters
+![KMeans Clusters](images/kmeans_clusters.png)
 
 ---
 
-## 🧠 Technologies Used
+### DBSCAN Clusters
+![DBSCAN Clusters](images/dbscan_clusters.png)
+
+---
+
+## Technologies Used
 
 - Python
 - Pandas
@@ -131,34 +128,25 @@ The clustering algorithms successfully identified different customer profiles su
 
 ---
 
-## 🚀 Installation
+## Installation
 
 Install required libraries:
 
 ```bash
 pip install -r requirements.txt
-
----
-
-## ▶️ Run the Project
+Run the Project
 
 Launch Jupyter Notebook:
 
-```bash
 jupyter notebook
+Conclusion
 
----
-
-## 📌 Conclusion
-
-This project demonstrates the effectiveness of clustering techniques for customer segmentation.  
+This project demonstrates the effectiveness of clustering techniques for customer segmentation.
 Different algorithms (KMeans, Agglomerative Clustering, and DBSCAN) were applied and compared.
 
-KMeans provided clear and well-balanced clusters, while DBSCAN helped identify noise and outliers.  
+KMeans provided clear and well-balanced clusters, while DBSCAN helped identify noise and outliers.
 These insights can be used to improve marketing strategies and customer targeting.
-
-## 👩‍💻 Author
-
-- **Name:** Nouhaila Moufid  
-- **Program:** Information Systems Engineering   
-- **Project:** Mall Customers Segmentation using Clustering
+Author
+Name: Nouhaila Moufid
+Program: Information Systems Engineering
+Project: Mall Customers Segmentation using Clustering
