@@ -134,19 +134,24 @@ Install required libraries:
 
 ```bash
 pip install -r requirements.txt
-Run the Project
+```
+## Run the Project
 
 Launch Jupyter Notebook:
-
 jupyter notebook
-Conclusion
+
+---
+
+## Conclusion
 
 This project demonstrates the effectiveness of clustering techniques for customer segmentation.
 Different algorithms (KMeans, Agglomerative Clustering, and DBSCAN) were applied and compared.
-
 KMeans provided clear and well-balanced clusters, while DBSCAN helped identify noise and outliers.
 These insights can be used to improve marketing strategies and customer targeting.
-Author
-Name: Nouhaila Moufid
-Program: Information Systems Engineering
-Project: Mall Customers Segmentation using Clustering
+
+---
+
+## Author
+- **Name:** Nouhaila Moufid  
+- **Program:** Information Systems Engineering  
+- **Project:** Mall Customers Segmentation using Clustering
